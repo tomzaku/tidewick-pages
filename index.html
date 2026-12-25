@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tidewick</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="/assets/index-CDjq_aBS.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C4_cYdIG.css">
+</head>
+<body><canvas id="game"></canvas>
+<div id="hud">
+  <section id="craft" class="live" aria-label="Crafting"><div id="tabs" class="card"></div><div id="recipes" class="card" hidden></div></section>
+  <aside id="right">
+    <div id="mapcard"><canvas id="map" width="322" height="322"></canvas><span id="place"></span></div>
+    <div id="clock"><div><span id="date"></span><span id="tide"></span></div>
+      <svg viewBox="0 0 220 60" aria-hidden="true"><path id="fill" fill="#4fb3b044"/><path id="curve" fill="none" stroke="#4fb3b0" stroke-width="3"/><g id="now"><circle r="7" fill="#ffcf6b" stroke="#10243a" stroke-width="2"/></g></svg></div>
+    <div id="rings"><div class="ring" id="hp" style="--c:#f0605c"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 14.6 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 14.6 12 20 12 20Z"/></svg></i><b></b><span data-i18n>Health</span></div><div class="ring" id="hunger" style="--c:#eba63c"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14a7 7 0 0 1-4 6.3V19H9v-1.7A7 7 0 0 1 5 11ZM9 9q-1.5-2 0-4M13 9q-1.5-2 0-4"/></svg></i><b></b><span data-i18n>Hunger</span></div><div class="ring" id="warmth" style="--c:#45c0b8"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 5.6 5 10.2A5 5 0 0 1 7 13c0-2 1-3 2-4 .3 1.6 1 2.3 1.8 2.5C10.500 8 11 5 12 3Z"/></svg></i><b></b><span data-i18n>Warmth</span></div><div class="ring" id="nerve" style="--c:#a48cf0"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.500-6 9-6 9 6 9 6-3.500 6-9 6-9-6-9-6ZM12 9a3 3 0 1 0 .01 0Z"/></svg></i><b></b><span data-i18n>Nerve</span></div></div>
+    <div id="state"><span id="wet" hidden></span><span id="heat" hidden></span><span id="hull" hidden></span></div>
+    <div id="goal" class="live"></div>
+  </aside>
+  <div id="boss" class="card" hidden><strong></strong><div></div></div><div id="chest" class="card live" hidden></div>
+  <div id="atlas" class="card live" hidden><header><strong data-i18n>Map</strong><span id="maphint"></span><button class="shut" data-i18n>Close</button></header><canvas id="bigmap" width="966" height="966"></canvas></div>
+  <div id="gains"></div><div id="log" aria-live="polite"></div><div id="skills" class="card live" hidden></div><div id="cheats" class="card live" hidden></div><div id="acts" class="live"><button id="cast" class="card"></button><button id="skillbtn" class="card"></button></div><div id="pack" class="card live"></div><div id="tip" class="card" hidden></div><div id="info" class="card" role="tooltip" hidden></div>
+</div>
+<div id="menu" hidden><h1></h1><p class="text"></p><div class="opts" hidden></div><div class="btns"></div><p class="keys" data-i18n>WASD or click to move. Space to gather and use. F to attack, R for your ability, K for skills. 1 to 9 to use items. Q and E turn the camera, scroll zooms. M opens the map, N mutes, Esc pauses. H hides the panels.</p></div></body></html>
